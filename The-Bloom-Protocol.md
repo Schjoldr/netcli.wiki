@@ -1,6 +1,6 @@
 <img src="https://raw.githubusercontent.com/Schjoldr/netcli/main/bloom-logo.png" alt="The Bloom Protocol" width="460">
 
-The Bloom Protocol is a story you play through Cisco IOS in NetCLI. It begins in a basement in 2003. As you play, the terminal is how you explore the network and put what you learn to work.
+The Bloom Protocol is a point-and-click IT mystery in NetCLI. It’s 2003, and Per-Tommy has put the coffee maker on the network. Click through the office, then fix the faults in a Cisco IOS terminal.
 
 ## Getting started
 
